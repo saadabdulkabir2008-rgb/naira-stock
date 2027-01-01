@@ -1,0 +1,79 @@
+:root{--font-display:var(--font-body);--color-muted:#516483}
+body{font-kerning:normal}
+h1,h2,h3{letter-spacing:-.028em;text-wrap:balance}
+.site-header{box-shadow:0 4px 24px #0a225609}
+.btn,.portal-links a,.side__link{transition:background-color .2s,box-shadow .2s,transform .2s}
+.btn.btn--gold{background:linear-gradient(110deg,#ffda75,#ffb932);color:#091f49;box-shadow:0 4px 12px #ac610218}
+.campaign,.auth-page{background:#f3f7ff}
+.campaign .campaign__inner{max-width:1160px}
+.academy-hero,.login-intro,.shell .portal-banner{background:radial-gradient(ellipse at 90% 45%,#18459b,transparent 64%),linear-gradient(125deg,#061939,#102d68);color:white;box-shadow:0 14px 36px #09266017}
+.academy-hero{display:grid;grid-template-columns:1.24fr 1fr;align-items:center;padding:clamp(28px,4vw,60px);border-radius:26px;margin:8px 0 28px;gap:12px;text-align:left}
+.academy-label{display:inline-flex;gap:10px;align-items:center;color:#ffda82;font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.12em}
+.academy-label:before{content:"";width:8px;height:8px;background:#ffcb56;border-radius:50%;box-shadow:0 0 0 5px #ffca5322}
+.academy-hero h1,.login-intro h2{color:white;font-size:clamp(36px,4.4vw,62px);line-height:1.05;letter-spacing:-.045em;margin:18px 0;text-transform:none}
+.academy-hero p,.login-intro p{color:#d6e6ff;font-size:clamp(16px,1.45vw,20px);max-width:42ch;line-height:1.55}
+.hero-actions{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:28px}
+.hero-actions>a:last-child{color:white;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.market-art{width:100%;max-width:460px;display:block;margin:auto}
+.campaign .campaign__gain,.campaign .campaign__details,.auth-card{background:white;border:1px solid #dce5f3;border-radius:20px;padding:clamp(20px,2.4vw,34px);box-shadow:0 8px 28px #09266009}
+.campaign .campaign__gain li{font-size:16px;line-height:1.55}
+.campaign .campaign__gain ul{display:grid;gap:12px}
+#packages{scroll-margin-top:100px}
+.academy-login{display:flex;align-items:center;justify-content:center;gap:clamp(22px,5vw,88px);background:linear-gradient(135deg,#edf4ff,#f9fbff)}
+.login-intro{max-width:480px;width:45%;padding:42px;border-radius:24px}
+.login-intro h2{font-size:clamp(34px,3.5vw,49px)}
+.login-intro .market-art{max-width:330px;margin-top:14px}
+.auth-card input:focus,.portal-search:focus{outline:3px solid #518cf950;outline-offset:2px}
+.shell{background:linear-gradient(#eaf1fd,#f6f8fc 360px)}
+.shell .shell__side{background:linear-gradient(170deg,#102e66,#071939 80%)}
+.shell .side__link.is-active{background:linear-gradient(100deg,#265ac1,#1d4292);color:white}
+.portal-search{flex:none;display:block;margin:12px 14px 0;width:calc(100% - 28px);padding:10px 12px;border-radius:10px;border:1px solid #ffffff36;background:#ffffff0d;color:white;font:inherit;font-size:14px}
+.portal-search::placeholder,.menu-empty{color:#c3d4f4}
+.menu-empty{padding:12px;font-size:14px}
+.shell .page-head__title{letter-spacing:-.04em}
+.shell .card,.portal-links a{box-shadow:0 6px 20px #102c5907;border-color:#dee7f6}
+.shell .portal-banner{border-left:5px solid #f6ba44}
+.shell .portal-links a{border-radius:14px}
+@media(hover:hover){.btn:not(:disabled):hover,.portal-links a:hover{transform:translateY(-2px);box-shadow:0 8px 18px #102e661a}}
+@media(prefers-reduced-motion:no-preference){
+.market-art{animation:rise .75s ease-out both}
+.shell__content>.page-head,.auth-card{animation:rise .3s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
+@media(max-width:800px){
+.academy-hero{grid-template-columns:1fr;padding:26px 22px;gap:0}
+.academy-hero .market-art{max-width:230px;margin-top:12px}
+.academy-login{flex-direction:column;justify-content:flex-start;padding-block:24px;gap:16px}
+.login-intro{width:100%;padding:22px}
+.login-intro h2{font-size:30px;margin:8px 0}
+.login-intro p{font-size:15px;margin:0}
+.login-intro img{display:none}
+.hero-actions{gap:14px;margin-top:18px}
+.portal-search{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.btn,.portal-links a,.side__link{transition:none!important;transform:none!important}}
+.dashboard-home{font-size:16px;font-weight:750;color:#163d89;text-decoration:underline;text-underline-offset:4px}
+.shell .side__nav{min-height:0;overflow-y:auto;touch-action:pan-y}
+.admin-start{margin-bottom:26px}
+.task-intro{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:16px 20px;background:#0e2b60;color:white;border-radius:15px 15px 0 0;font-size:18px}
+.task-intro a{color:#ffda82;font-size:14px}
+.task-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:12px;margin:14px 0}
+.task-grid a{display:flex;align-items:flex-start;gap:13px;padding:18px;background:white;border:1px solid #d6e1f4;border-radius:14px;color:#112e60;text-decoration:none;box-shadow:0 4px 10px #122d5806;font-weight:700}
+.task-grid a:is(:hover,:focus-visible){border-color:#245bd3;background:#f8fbff}
+.task-grid svg{flex:none;color:#2358be;background:#e8efff;box-sizing:content-box;padding:10px;border-radius:12px}
+.task-grid a:nth-child(3n+1) svg{color:#845309;background:#fff1cc}
+.task-grid a:nth-child(3n) svg{color:#066354;background:#ddf6ec}
+.task-grid strong{font-size:16px}
+.task-grid small{display:block;margin-top:4px;font-size:14px;line-height:1.42;color:#506381;font-weight:400}
+.admin-start summary{cursor:pointer;font-weight:700;color:#204c9a;padding:10px 0}
+@media(max-width:600px){.task-grid a{padding:13px}.shell__top:has(.dashboard-home){gap:6px;padding-inline:10px}.dashboard-home{font-size:14px}.shell__top:has(.dashboard-home) .shell__actions{gap:4px}}
+
+.task-help{border:1px solid #c5d8fa;border-radius:14px;padding:14px 18px;margin-bottom:20px;background:white}
+.task-help summary{color:#184798;font-weight:700;cursor:pointer}
+.task-help ol{padding-left:22px;max-width:75ch}
+.task-help li{margin:10px 0;padding-left:5px}
+.task-help li::marker{font-weight:700;color:#2050af}
+.teach-switch{display:flex;gap:6px;padding:5px;border-radius:14px;background:#edf3fc;max-width:480px}
+.teach-switch button{font:inherit;cursor:pointer;font-weight:650;border:0;flex:1;padding:12px 6px;border-radius:10px;color:#173867;background:transparent}
+.teach-switch button[aria-pressed=true]{background:#143e91;color:white}
+
+.host-tips{padding:12px 16px;color:#143962;background:#eaf3ff;border-radius:12px;font-size:14px;line-height:1.5}

@@ -1,0 +1,36 @@
+# Dependencies and build output
+node_modules/
+dist/
+.venv/
+*.tsbuildinfo
+
+# Secrets — never commit any of these
+.env
+.env.*
+!.env.example
+*.pem
+wrangler.toml
+
+# The local environment's own database and object storage
+.local-stack/
+.tmp-review/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# The old demonstration's data and uploaded files
+legacy/**/*.db
+legacy/backend/media/
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+/certificates/
+/cohort1-inventory.csv
+/studio-private.*

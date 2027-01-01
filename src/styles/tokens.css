@@ -1,0 +1,78 @@
+/* Design tokens. The colour, spacing, type and radius values are the ones the
+   project already used, kept so the brand looks the same as before. */
+:root {
+  color-scheme: light;
+
+  /* Colour */
+  --color-navy-950: #081a42;
+  --color-navy-800: #10275b;
+  --color-navy-700: #1a3a80;
+  --color-blue-700: #2456d8;
+  --color-blue-100: #edf2ff;
+  --color-gold-500: #f4b942;
+  --color-gold-300: #f8d77a;
+  --color-gold-100: #fdf3d8;
+  --color-white: #fff;
+  --color-canvas: #f4f6fb;
+  --color-ink: #17233d;
+  --color-muted: #68748a;
+  --color-border: #dde3ef;
+  --color-border-strong: #c3cce0;
+  --color-success: #16866d;
+  --color-success-bg: #e6f5f0;
+  --color-danger: #a52c2c;
+  --color-danger-bg: #fbecec;
+  --color-warning: #8a5a00;
+  --color-warning-bg: #fff5db;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --page-gutter: 24px;
+  --content-width: 1180px;
+
+  /* Type */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --font-body: Inter, "Aptos", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --line-height: 1.55;
+
+  /* Shape and depth */
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --shadow-panel: 0 12px 32px rgba(16, 39, 91, .08);
+  --shadow-float: 0 24px 64px rgba(8, 26, 66, .22);
+  --focus-ring: 0 0 0 3px rgba(36, 86, 216, .35);
+
+  /* Short names used throughout */
+  --navy: var(--color-navy-950);
+  --primary: var(--color-navy-800);
+  --royal: var(--color-blue-700);
+  --gold: var(--color-gold-500);
+  --gold-light: var(--color-gold-300);
+  --white: var(--color-white);
+  --bg: var(--color-canvas);
+  --text: var(--color-ink);
+  --muted: var(--color-muted);
+  --border: var(--color-border);
+  --green: var(--color-success);
+  --red: var(--color-danger);
+
+  --sidebar-width: 248px;
+}

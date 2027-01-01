@@ -1,0 +1,26 @@
+.studio{display:grid;gap:18px;min-width:0;margin-block:16px;overflow-wrap:anywhere}
+.studio>*{min-width:0}
+.atelier,.studio-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;align-items:start}
+.studio-panel{min-width:0;border:1px solid #d7e1ef;border-radius:18px;background:white;padding:clamp(15px,2vw,26px);box-shadow:0 8px 26px #13274709}
+.studio :is(fieldset,section,form,.studio-panel){display:grid;gap:13px;min-width:0}
+.studio fieldset{border:1px solid #ccdaee;border-radius:14px;padding:12px}
+.studio :is(legend,label){color:#122c54;font-size:14px;font-weight:650}
+.studio input:not([type=checkbox]),.studio select{display:block;box-sizing:border-box;margin:6px 0;width:100%;max-width:100%;min-width:0;border:1px solid #bbcee9;border-radius:9px;padding:10px;background:white;color:#172c4a;font-size:16px}
+.studio input[type=checkbox]{width:18px;height:18px;vertical-align:middle}
+.studio button{cursor:pointer;border:1px solid #c0d2ee;background:#eef4ff;border-radius:10px;color:#16396e;font-weight:700;padding:11px 14px;overflow-wrap:anywhere}
+.studio button:hover,.studio [aria-pressed=true]{background:#103674;color:white}
+.studio button.gold{background:#ffca5c;color:#081e46}
+.studio button:disabled{opacity:.58;cursor:default}
+.studio :is(.tools,.codes){display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.studio .tools>*{min-width:0;max-width:100%}
+.studio .tools>:is(label,input,select){flex:1 1 170px}
+.studio img,.studio canvas{max-width:100%;height:auto;border-radius:9px}
+.studio canvas{width:100%;background:#edf1fe}
+.studio .portrait{border-top:5px solid #e7af37}
+.studio-status:not(:empty){padding:12px;background:#fff2c7;color:#402d0a;border-radius:10px;position:sticky;top:6px;z-index:2}
+.studio-status:empty{display:none}
+.studio .codes a{overflow-wrap:anywhere}
+.studio .studio-panel>*{min-width:0}
+@media(max-width:720px){.atelier{grid-template-columns:1fr}.studio .tools{gap:8px}}
+
+.design-modal{z-index:120;position:fixed;inset:0;margin:auto;border:none;border-radius:18px;max-width:min(640px,95vw);max-height:92dvh;overflow:auto;box-shadow:0 0 0 100vmax #07193ab0}.design-modal img{display:block;margin:10px auto 0;max-height:77dvh;object-fit:contain}

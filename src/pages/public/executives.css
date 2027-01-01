@@ -1,0 +1,18 @@
+.executives{scroll-margin-top:6rem}
+.executives .section__head{max-width:76ch;margin:0 auto 2.5rem;text-align:center}
+.executives .section__head p{margin-top:1rem;line-height:1.7}
+.executive-roster{list-style:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));padding:0;margin:0;gap:2.5rem 1rem;text-align:center}
+.executive-roster li{grid-column:span 3;min-width:0}
+.executive-roster li:nth-child(-n+3){grid-column:span 4}
+.executive-photo{width:min(80%,116px);aspect-ratio:1;border-radius:50%;margin:0 auto 1.25rem;box-shadow:0 0 0 4px white,0 0 0 6px #193778,0 8px 24px #0e285a1c}
+.executive-roster li:nth-child(-n+3) .executive-photo{width:min(80%,142px);box-shadow:0 0 0 4px white,0 0 0 6px #dda939,0 8px 24px #0e285a1c}
+.executive-roster h3{font-size:1.05rem;line-height:1.35;color:#102857;margin:0}
+.executive-roster p{color:#345389;font-size:.94rem;margin:.4rem 0 0}
+.executive-footer{margin:2.75rem auto 0;padding-top:2rem;border-top:1px solid #dae2ee;text-align:center;overflow-wrap:anywhere}
+.executive-footer .cluster{justify-content:center;margin:1rem 0}
+.executive-footer p{margin:.6rem 0}
+@media(max-width:720px){
+  .executive-roster li,.executive-roster li:nth-child(-n+3){grid-column:span 6}
+  .executive-roster li:first-child{grid-column:span 12}
+  .executive-roster h3{font-size:.97rem}
+}
